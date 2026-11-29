@@ -1,74 +1,97 @@
-# Hi there, I'm Maroua 👋
+# Hello, I'm Maroua 👋
 
-### Network Engineering Student | Cloud Computing Learner | Cybersecurity Enthusiast | Aspiring Developer
+### Network Engineering Student | Programmer | Networking Enthusiast
 
-I'm a Network Engineering student passionate about technology, networking, and software development.
+I'm Maroua, a Network Engineering student passionate about programming, computer networks, and technology.
 
-I'm currently expanding my knowledge in Cloud Computing and Cybersecurity while developing my skills in Web, Mobile, and Backend Development.
+I enjoy learning new things, building projects, and improving my technical skills.
 
 ---
 
 ## 🚀 About Me
 
 - 🎓 Network Engineering Student.
-- 🌐 Background in Computer Networking.
-- ☁️ Exploring Cloud Computing.
-- 🔐 Learning Cybersecurity.
-- 💻 Basic knowledge of Web, Mobile & Backend Development.
-- 🤝 Open to collaboration and learning opportunities.
+- 🌐 Interested in Computer Networking and Network Configuration.
+- 💻 Programming with C, C++, JavaScript, and PHP.
+- 🔧 Practicing network design using Cisco Packet Tracer.
+- 🖥️ Working with Visual Studio Code.
+- 📚 Always learning and improving my technical skills.
+- 🤝 Open to collaboration and new opportunities.
 
 ---
 
 ## 🛠️ Technical Skills
 
-- **Programming:** C, C++, JavaScript, PHP, Assembly.
-- **Development:** Web Development, Mobile Development, Backend Development.
-- **Networking:** Computer Networks, Cisco Networking, Network Fundamentals.
-- **Systems:** Linux, Kali Linux.
+**Programming Languages**
+- C
+- C++
+- JavaScript
+- PHP
+
+**Networking**
+- Computer Networks
+- Network Fundamentals
+- Network Configuration
+- Cisco Packet Tracer
+
+**Tools**
+- Visual Studio Code
+- Git & GitHub
 
 ---
 
-## 💡 Projects
+## 💻 Tech Stack
 
-- 🌐 Web Development Projects.
-- 📱 Mobile Application Projects.
-- 🌐 Networking & Configuration Labs.
-- 💻 Academic Programming Projects.
+### Programming
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,js,php" />
+</p>
+
+### Web Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,php" />
+</p>
+
+### Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github" />
+</p>
 
 ---
 
-## 🧰 Tech Stack
+## 📂 Projects
 
-### 💻 Programmin
+- 🌐 **Enterprise Network Design** – Network topology and configuration using Cisco Packet Tracer.
+- 💻 **Programming Projects** – Academic projects using C and C++.
+- 🌍 **Web Development Projects** – Projects using JavaScript and PHP.
 
-### 🌐 Web Development
+---
 
-\
+## 📊 GitHub Statistics
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=zineb-amara&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zineb-amara&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
 
-### 🌐 Networking & Cybersecurity
+---
 
+## 🔥 GitHub Streak
 
-
-\
-
-
-### ⚙️ Tools & Environments
-
-
-
-
-\
-
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=zineb-amara&theme=tokyonight&hide_border=true"/>
+</p>
 
 ---
 
 ## 🤝 Let's Connect
 
-- 💼 LinkedIn: [Your LinkedIn URL](https://www.linkedin.com/)
-- 📧 Email: [Your Email](mailto\:your@email.com)
-- 🌐 GitHub: [Your GitHub Profile](https://github.com/)
+- 💼 LinkedIn: [My LinkedIn](YOUR_LINKEDIN_URL)
+- 📧 Email: YOUR_EMAIL
+- 🌐 GitHub: [My GitHub](https://github.com/zineb-amara)
 
 ---
 
-⭐ *Always learning, always building, always improving.*
+<p align="center">
+  ⭐ Always learning, always building, always improving.
+</p>
