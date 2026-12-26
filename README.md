@@ -69,7 +69,7 @@ I enjoy building projects, exploring new technologies, and continuously improvin
 
 - 💼 LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/maroua-rahiche-56b38b397?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 - 📧 Email:(m_rahiche@ensticp.edu.dz)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/3AUhQ5kF)
+- ![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/3AUhQ5kF)
 ---
 
 ⭐ *Always learning, building, and exploring new technologies.*
